@@ -4,5 +4,7 @@ d2704f88987c3511dce5db66840ef37fd505426063a9ba65467815c408479b37  carousels/caro
 af0664e8a5d2ee3f12930d5f2ecbb3502302753c2d19e35bebb7864aa58c34f5  carousels/carousel-01-5-ways-ticket-chaos/slide-04-im-on-the-list.jpg
 c4ede8b40301b54356fc48a45cf1c799599dc9019b3664b1b86c5aa76ee88504  carousels/carousel-01-5-ways-ticket-chaos/slide-05-money-mismatch.jpg
 fa86e01c5a34f8e81cb29f757c3b7c98f1a1fd0f0dedcad7e35fc68e900a4cb9  carousels/carousel-01-5-ways-ticket-chaos/slide-06-nobody-owns-gate.jpg
+c800ca5400d33290a74fc6cb3d4c55eb742dcfb924be526367caa59327e18746  covers/reel-01-screenshot-to-real-ticket-cover.jpg
 2a7faf36b091b552921ed1dca330a229abd477e2205d96fc5b6a7230adc8772e  posters/poster-01-screenshots-not-tickets.jpg
 acc1acb8eadcbb66217b47d196f5f1c0ed8a1745cc5bbc45bb55e43c77697ebd  posters/poster-02-the-6pm-panic-antigravity.jpg
+1b3ea5d22ac3dfb93632f33a160d3a46e0e8abb793e1ca0fdc0de3f200298198  reels/reel-01-screenshot-to-real-ticket.mp4
